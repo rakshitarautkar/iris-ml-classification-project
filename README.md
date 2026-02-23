@@ -1,29 +1,111 @@
-# MICROPROJECT 6.2: Model Deployment & Production
+# 🌸 Iris Flower Classification – Machine Learning Project
 
-## 📚 Overview
-This microproject guides you through model deployment & production. You will learn practical skills and apply them to real datasets.
+## 📌 Project Overview
+This microproject demonstrates a complete machine learning classification pipeline using the Iris dataset. The objective of the project is to classify iris flowers into different species based on their physical measurements.
 
-## 🎯 Learning Outcomes
-By completing this microproject, you will:
-- Master key concepts in this unit
-- Apply techniques to real-world datasets
-- Build working models and evaluate their performance
+The project implements data loading, preprocessing, model training, evaluation, and visualization using Python and Scikit-learn.
 
-## 📋 Folder Contents
-- `README.md` - This file
-- `HOW_TO_DO.md` - Step-by-step guide
-- `DATASET.md` - Dataset info and loading code
-- `SOLUTION_TEMPLATE.ipynb` - Starter notebook
-- `SAMPLE_SOLUTION.ipynb` - Reference solution
-- `PROJECT.md` - Full project description
+---
 
-## ⏱️ Duration
-1-2 weeks
+## 📊 Dataset Information
 
-## 🧑‍🎓 Difficulty
-⭐ Beginner
+The dataset used in this project is the **Iris Dataset**, which contains 150 samples of iris flowers divided into three species:
 
-## 🚀 Getting Started
-1. Read HOW_TO_DO.md for instructions
-2. Check DATASET.md for data info
-3. Open SOLUTION_TEMPLATE.ipynb and start coding!
+- Setosa
+- Versicolor
+- Virginica
+
+Each sample contains four features:
+
+- Sepal Length
+- Sepal Width
+- Petal Length
+- Petal Width
+
+The dataset is built into Scikit-learn and is widely used for learning and demonstrating classification algorithms.
+
+---
+
+## 🛠 Technologies Used
+
+- Python
+- Pandas
+- NumPy
+- Matplotlib
+- Scikit-learn
+- VS Code
+- Git & GitHub
+
+---
+
+## 🤖 Machine Learning Model Used
+
+### Logistic Regression
+
+Logistic Regression is a supervised machine learning algorithm used for classification problems. In this project, it is used to classify iris flowers into three species.
+
+---
+
+## 🔄 Project Workflow
+
+1. Import required libraries
+2. Load Iris dataset
+3. Data exploration and preprocessing
+4. Train-test data splitting
+5. Model training using Logistic Regression
+6. Model evaluation using:
+   - Accuracy Score
+   - Classification Report
+   - Confusion Matrix
+7. Visualization of results
+
+---
+
+## 📈 Model Evaluation Metrics
+
+The model performance is evaluated using:
+
+- Accuracy Score
+- Precision
+- Recall
+- F1-Score
+- Confusion Matrix
+- Class-wise Accuracy
+
+The model achieved high accuracy with minimal misclassification.
+
+---
+
+## 📷 Visualizations Included
+
+- Confusion Matrix
+- Prediction Distribution Histogram
+
+These visualizations help in understanding the classification performance clearly.
+
+---
+
+## 🎯 Conclusion
+
+The project successfully implemented a complete machine learning classification pipeline. The Logistic Regression model demonstrated strong performance on the Iris dataset.
+
+This project provides a clear understanding of supervised learning, model evaluation, and result visualization.
+
+---
+
+## 👩‍💻 Author
+
+**Name:** Rakshita Rautkar  
+**Course:** Machine Learning  
+**Project Type:** Academic Microproject  
+**Tools Used:** Python, VS Code, GitHub  
+
+---
+
+## 🔗 GitHub Repository
+
+You can access the full project code and documentation in this repository.
+
+---
+
+⭐ If you found this project helpful, feel free to explore and learn from it!
